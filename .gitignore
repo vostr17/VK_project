@@ -1,0 +1,5 @@
+.env
+vk_bot.log
+.venv/
+__pycache__/
+.idea
